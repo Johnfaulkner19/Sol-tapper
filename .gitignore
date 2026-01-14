@@ -1,0 +1,4 @@
+node_modules/
+server/server-keypair.json
+server/.env
+client/node_modules/
